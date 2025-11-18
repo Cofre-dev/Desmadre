@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "category": "VERDAD_CANDENTE",
+    "title": "CONFIESA CONCHETUMARE",
+    "text": "¿Cuál es el audio más vergonzoso que mandaste curao a tu crush? Si no contestas, todos asumen que te gusta el pico.",
+    "penalty": "2 shots o admite públicamente tu gusto por el pico",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 2,
+    "category": "VERDAD_CANDENTE",
+    "title": "STALKER PROFESIONAL",
+    "text": "¿Has buscado a tu ex en Google/Instagram estando en la pega? Cuenta la historia completa, maraca.",
+    "penalty": "3 tragos por cada vez que lo admitas haber hecho esta semana",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 3,
+    "category": "VERDAD_CANDENTE",
+    "title": "LA FOTO MALDITA",
+    "text": "Muestra la foto más aweonada de tu galería. Si te niegas, claramente es un dick pic que mandaste.",
+    "penalty": "Shot doble y todos asumen lo peor",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 4,
+    "category": "VERDAD_CANDENTE",
+    "title": "EL MENTIROSO CULIÁO",
+    "text": "¿Le has mentido a alguien aquí sobre algo importante? Di la mentira o admite que eres más falso que peso venezolano.",
+    "penalty": "Toma hasta el fondo del vaso",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 5,
+    "category": "VERDAD_CANDENTE",
+    "title": "DISCRIMINACIÓN AMOROSA",
+    "text": "Di con quién de aquí JAMÁS te acostarías ni curao. Y explica por qué, sin piedad.",
+    "penalty": "3 shots y la siguiente carta la elige tu víctima",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 6,
+    "category": "RETO_EPICO",
+    "title": "LLAMADA CUÁTICA",
+    "text": "Llama a tu crush/ex y dile 'oye, soñé contigo anoche y despierto bien caliente'. EN ALTAVOZ.",
+    "penalty": "3 shots seguidos si te rajas, maraca",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 7,
+    "category": "RETO_EPICO",
+    "title": "PERREO INTENSO",
+    "text": "Pégate un perreo al piso estilo Bad Bunny. Si no llegas al suelo completo, eres más tieso que Harold Mayne-Nicholls hablando de fútbol.",
+    "penalty": "4 shots por fome",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 8,
+    "category": "RETO_EPICO",
+    "title": "INTERCAMBIO SEXUAL",
+    "text": "Intercambia una prenda con el jugador más feo del grupo (votación rápida). Úsenla por 15 minutos.",
+    "penalty": "Vaso completo si te niegas",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 9,
+    "category": "RETO_EPICO",
+    "title": "DECLARACIÓN PÚBLICA",
+    "text": "Sube una historia: 'Voy a votar por Eduardo Artés porque la revolución viene' y déjala 1 hora. Sin contexto.",
+    "penalty": "5 tragos si la borras antes de tiempo",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 10,
+    "category": "RETO_EPICO",
+    "title": "EL BESO AWKWARD",
+    "text": "Dale un beso en la boca (piquito) al jugador más feo según votación del grupo. Con lengua son 2 turnos gratis.",
+    "penalty": "Shot doble y pierdes tu próximo turno, cagón",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 11,
+    "category": "BEBIDA_RAPIDA",
+    "title": "LOS LLORONES",
+    "text": "Todos los que hayan llorado viendo Coco o cualquier película de Disney, ¡TOMAN DOBLE! Machos sensibles.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 12,
+    "category": "BEBIDA_RAPIDA",
+    "title": "CLUB DE CORNUDOS",
+    "text": "Los que tengan pareja toman un shot. Los solteros votan a quién creen que están cagando y esa persona toma doble.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 13,
+    "category": "BEBIDA_RAPIDA",
+    "title": "GUERRA DE CLASES",
+    "text": "Los cuicos con iPhone toman. Los pobres con Android celebran pero igual toman porque son pobres y sufren.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 14,
+    "category": "REGLA_DE_LA_CASA",
+    "title": "SALUDO REVOLUCIONARIO",
+    "text": "Antes de tomar todos deben decir '¡Viva Artés!' con el puño en alto. El que olvide toma doble y es un burgués.",
+    "penalty": "N/A",
+    "colorCode": "#FFCC00"
+  },
+  {
+    "id": 15,
+    "category": "REGLA_DE_LA_CASA",
+    "title": "ACENTO FACHO",
+    "text": "Solo se habla con acento de cuico fino hasta la siguiente regla. Ej: 'Oyeee pero qué ordinariiiio'. El que falle, bebe.",
+    "penalty": "N/A",
+    "colorCode": "#FFCC00"
+  },
+  {
+    "id": 16,
+    "category": "VERDAD_CANDENTE",
+    "title": "CUPIDO MALDITO",
+    "text": "¿A quién de aquí le presentarías tu hermana/o? ¿Y a quién NI CAGANDO? Explica por qué sin filtro.",
+    "penalty": "2 shots por cada persona que nomines",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 17,
+    "category": "RETO_EPICO",
+    "title": "KARAOKE FLAITE",
+    "text": "Canta 'Gasolina' de Daddy Yankee como si fueras Eduardo Artés pidiendo el voto. CON CONVICCIÓN.",
+    "penalty": "3 tragos si no convences al grupo",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 18,
+    "category": "BEBIDA_RAPIDA",
+    "title": "LOS DESESPERADOS",
+    "text": "Todos los que hayan usado Tinder esta semana, ¡SHOT INMEDIATO! Los que tienen Grindr, shot doble.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 19,
+    "category": "VERDAD_CANDENTE",
+    "title": "ESCALA DEL COPETE",
+    "text": "Del 1 al 10, ¿qué tan curao quieres terminar? Si decís menos de 7, todos piensan que eres un amargado ql.",
+    "penalty": "Toma la diferencia entre tu número y 10",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 20,
+    "category": "RETO_EPICO",
+    "title": "LAGARTIJAS O PICO",
+    "text": "Haz 15 lagartijas. Por cada una que no hagas, admites públicamente que te gusta el pico. El grupo cuenta.",
+    "penalty": "1 shot por lagartija faltante + humillación eterna",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 21,
+    "category": "VERDAD_CANDENTE",
+    "title": "PELEA DE CURADOS",
+    "text": "Cuenta la pelea más ridícula que tuviste curao. Si te niegas, eres más cobarde que Parisi huyendo del país.",
+    "penalty": "4 tragos si te ríes contándola",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 22,
+    "category": "VERDAD_CANDENTE",
+    "title": "COPIÓN CULIAO",
+    "text": "¿Le has copiado a alguien en un examen o trabajo? ¿Le has hecho trabajos a otros por plata? Cuenta todo, corrupto.",
+    "penalty": "Vaso completo y promete una ronda de completos",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 23,
+    "category": "VERDAD_CANDENTE",
+    "title": "EL FRACASADO",
+    "text": "Cuenta tu mayor cagazo en la pega o en el amor. Ríete de ti mismo o admite que eres amargado.",
+    "penalty": "Shot de tequila puro si no convences",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 24,
+    "category": "VERDAD_CANDENTE",
+    "title": "GUILTY PLEASURE",
+    "text": "Confiesa tu obsesión musical/TV más vergonzosa. Si es peor que escuchar a Luis Jara, ganas inmunidad.",
+    "penalty": "2 shots y pon 30 segundos de esa wea",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 25,
+    "category": "VERDAD_CANDENTE",
+    "title": "COMPRAS ESTÚPIDAS",
+    "text": "¿Qué wea has comprado curao que al otro día pensaste 'qué reconchetumare'?",
+    "penalty": "3 shots por gil",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 26,
+    "category": "VERDAD_CANDENTE",
+    "title": "ÚLTIMO CHAT SIN CENSURA",
+    "text": "Muéstrale al de tu izquierda tu último chat de WhatsApp. TODO, sin borrar nada. Si es fome, eres fome.",
+    "penalty": "2 tragos si el chat es más fome que ver C13",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 27,
+    "category": "VERDAD_CANDENTE",
+    "title": "INFIDELIDAD VERBAL",
+    "text": "¿Has coqueteado con alguien aquí que no sea tu pareja? Di el nombre o todos asumen que fue con todos.",
+    "penalty": "Shot doble, te quitan el celu por 10 min",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 28,
+    "category": "RETO_EPICO",
+    "title": "EL MUDO WEÓN",
+    "text": "5 minutos comunicándote SOLO con sonidos de animales. Si hablas normal, tomas triple.",
+    "penalty": "3 shots por cada palabra que digas",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 29,
+    "category": "RETO_EPICO",
+    "title": "PASARELA RIDÍCULA",
+    "text": "Desfila en pelota (o ropa interior) por la sala. El grupo puntúa del 1-10. Menos de 6, bebes TODO.",
+    "penalty": "Copa entera si sacas menos de 6/10",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 30,
+    "category": "RETO_EPICO",
+    "title": "LLAMADA A MAMÁ",
+    "text": "Llama a tu vieja y dile 'Ma, estoy organizando una orgía, ¿llevas algo?' EN ALTAVOZ. Debes aguantar 30 seg.",
+    "penalty": "4 shots si cuélgas antes de tiempo",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 31,
+    "category": "RETO_EPICO",
+    "title": "SELFIE DEL TERROR",
+    "text": "Selfie haciendo la cara más aweonada posible. Súbela a tu historia con el texto 'Votaré por MEO mañana'. 1 hora mínimo.",
+    "penalty": "Shot doble y pierdes turno si la borras",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 32,
+    "category": "RETO_EPICO",
+    "title": "POKER FACE IMPOSIBLE",
+    "text": "El de tu derecha te cuenta su secreto sexual más raro. NO PUEDES REÍRTE. Ni sonreír, conchetumare.",
+    "penalty": "3 tragos si se te mueve un músculo",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 33,
+    "category": "BEBIDA_RAPIDA",
+    "title": "CLUB DE LA CALENTURA",
+    "text": "Los que se hayan acostado con alguien de este carrete en el pasado, ¡SHOT DE INMEDIATO! Sin vergüenza.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 34,
+    "category": "BEBIDA_RAPIDA",
+    "title": "DINOSAURIOS DIGITALES",
+    "text": "Los que sigan usando el mismo mail desde el colegio, ¡beban largo! Actualícense, viejos culiaos.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 35,
+    "category": "BEBIDA_RAPIDA",
+    "title": "TRAMPA MENTAL",
+    "text": "Todos gritan 'SOY WEÓN' en 3, 2, 1... Los que gritaron toman doble. Los callados se ríen.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 36,
+    "category": "BEBIDA_RAPIDA",
+    "title": "LOS FOMES",
+    "text": "Votación: Los 2 más fomes de la mesa ¡BEBEN DOBLE! Y explican por qué son tan lateros.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 37,
+    "category": "REGLA_DE_LA_CASA",
+    "title": "MANOS ARRIBA",
+    "text": "Una mano en la cabeza siempre. Por 10 minutos. Si te cachan sin ella, 3 shots y pareces aweonao.",
+    "penalty": "3 shots cada vez que te pillen",
+    "colorCode": "#FFCC00"
+  },
+  {
+    "id": 38,
+    "category": "REGLA_DE_LA_CASA",
+    "title": "LA TOS ASMÁTICA",
+    "text": "Después de cada frase debes toser como enfermo terminal. Olvidarlo = shot inmediato.",
+    "penalty": "Shot por cada olvido",
+    "colorCode": "#FFCC00"
+  },
+  {
+    "id": 39,
+    "category": "REGLA_DE_LA_CASA",
+    "title": "LENGUAJE INCLUSIVO OBLIGATORIO",
+    "text": "Prohibido 'tomar' o 'beber'. Ahora es 'hidratar el hoyo' o 'alimentar la guata'. Romper regla = sorbo.",
+    "penalty": "Sorbo por palabra prohibida",
+    "colorCode": "#FFCC00"
+  },
+  {
+    "id": 40,
+    "category": "REGLA_DE_LA_CASA",
+    "title": "VENDEDOR AMBULANTE",
+    "text": "Al volver del baño debes venderle algo ridículo a alguien (tu calzón, el aire). Precio negociable en tragos.",
+    "penalty": "2 tragos si no lo intentas",
+    "colorCode": "#FFCC00"
+  },
+  {
+    "id": 41,
+    "category": "VERDAD_CANDENTE",
+    "title": "XENOFOBIA CONFESA",
+    "text": "¿Has pensado alguna wea xenófoba en el metro cuando ves a alguien? Confiesa, todos lo hacemos, hipócrita.",
+    "penalty": "3 shots si te haces el santo",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 42,
+    "category": "VERDAD_CANDENTE",
+    "title": "EL TINDER FRACASADO",
+    "text": "Muestra tu peor match de Tinder. Si no tienes apps de citas, todos asumen que usas Grindr en incógnito.",
+    "penalty": "Shot doble por secreto mal guardado",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 43,
+    "category": "VERDAD_CANDENTE",
+    "title": "POLÍTICO DE MIERDA",
+    "text": "¿Por quién votarías si te obligaran: Artés, MEO, Parisi o Kaiser? Explica tu trauma.",
+    "penalty": "Toma un shot por cada uno que nombres",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 44,
+    "category": "VERDAD_CANDENTE",
+    "title": "RACISMO CASUAL",
+    "text": "¿Alguna vez has cruzado la calle cuando ves a alguien 'sospechoso'? Sé honesto, todos lo hemos hecho.",
+    "penalty": "Vaso entero si dices que nunca",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 45,
+    "category": "RETO_EPICO",
+    "title": "DISCURSO PRESIDENCIAL",
+    "text": "Imita un discurso de 30 segundos de Franco Parisi desde Alabama pidiendo plata por YouTube.",
+    "penalty": "3 shots si no convences",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 46,
+    "category": "RETO_EPICO",
+    "title": "CAMPAÑA POLÍTICA",
+    "text": "Convence al grupo de votar por Harold Mayne-Nicholls porque 'conoce el fútbol internacional'. 1 minuto.",
+    "penalty": "4 shots si no sacas ni una risa",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 47,
+    "category": "RETO_EPICO",
+    "title": "TIK TOK VERGONZOSO",
+    "text": "Graba un TikTok imitando a Kaiser haciendo un chiste malo. Súbelo o eres cagón.",
+    "penalty": "5 tragos si no lo subes",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 48,
+    "category": "RETO_EPICO",
+    "title": "BAILE REVOLUCIONARIO",
+    "text": "Baila y canta 'El pueblo unido' con coreografía. Artés estaría orgulloso... o no.",
+    "penalty": "Shot doble por mal comunista",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 49,
+    "category": "BEBIDA_RAPIDA",
+    "title": "LOS PITUTOS CULIAOS",
+    "text": "Todos los que entraron a la pega por contactos/pituto, TOMAN. Meritocracia mi pico.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 50,
+    "category": "BEBIDA_RAPIDA",
+    "title": "MIGRANTES DEL AMOR",
+    "text": "Los que se hayan acostado con alguien extranjero, shot doble. Cuenten nacionalidad para cachar el nivel.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 51,
+    "category": "BEBIDA_RAPIDA",
+    "title": "GENERACIÓN PRECARIA",
+    "text": "Los que vivan con sus papás teniendo más de 25, ¡TOMAN! Culpa de los boomers igual.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 52,
+    "category": "REGLA_DE_LA_CASA",
+    "title": "ACENTO VENEZOLANO",
+    "text": "Todos hablan como venezolano los próximos 10 min. 'Chamo', 'verga', 'marico'. El que falle, toma.",
+    "penalty": "Shot por no decir 'marico' al final de cada frase",
+    "colorCode": "#FFCC00"
+  },
+  {
+    "id": 53,
+    "category": "REGLA_DE_LA_CASA",
+    "title": "MODO FLAITE INTENSO",
+    "text": "Hablar como reggaetonero: 'baby', 'mami', 'yao yao'. El más cuico que hable normal, toma doble.",
+    "penalty": "Shot si usas palabras de más de 3 sílabas",
+    "colorCode": "#FFCC00"
+  },
+  {
+    "id": 54,
+    "category": "VERDAD_CANDENTE",
+    "title": "PREJUICIOS EXPUESTOS",
+    "text": "Confiesa un prejuicio que tengas y sepas que está mal. Sin filtro, todos los tenemos.",
+    "penalty": "4 shots si te haces el woke",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 55,
+    "category": "VERDAD_CANDENTE",
+    "title": "INFIDELIDAD MENTAL",
+    "text": "¿Has fantaseado con alguien de aquí que no sea tu pareja? Nombra o todos asumen que con todos.",
+    "penalty": "Vaso completo si te niegas",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 56,
+    "category": "RETO_EPICO",
+    "title": "CAMPAÑA MEO",
+    "text": "Convence al grupo de que Marco Enríquez-Ominami merece otra oportunidad. Tienes 1 minuto. Imposible.",
+    "penalty": "3 shots por cada argumento que te rebatan",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 57,
+    "category": "RETO_EPICO",
+    "title": "ESTADO DE WHATSAPP POLÍTICO",
+    "text": "Cambia tu estado de WhatsApp a 'Artés 2025 - La revolución es ahora'. Manténlo 2 horas.",
+    "penalty": "5 tragos si lo cambias antes",
+    "colorCode": "#FF00AA"
+  },
+  {
+    "id": 58,
+    "category": "BEBIDA_RAPIDA",
+    "title": "LOS LLORONES POLÍTICOS",
+    "text": "Todos los que hayan llorado con algún resultado electoral, ¡TOMAN! Sensibles culiaos.",
+    "penalty": "N/A",
+    "colorCode": "#FFFFFF"
+  },
+  {
+    "id": 59,
+    "category": "VERDAD_CANDENTE",
+    "title": "CLASISMO CUICO",
+    "text": "¿Has rechazado a alguien por su situación económica? Confiesa, cuico qlio. O eres pobre y amargado.",
+    "penalty": "Toma 3 shots por cada vez que lo admitas",
+    "colorCode": "#00FFCC"
+  },
+  {
+    "id": 60,
+    "category": "RETO_EPICO",
+    "title": "JINGLE POLÍTICO",
+    "text": "Crea un jingle de campaña para Kaiser Presidente en 30 seg. Debe incluir al menos un chiste malo.",
+    "penalty": "4 shots si ni tú te ríes",
+    "colorCode": "#FF00AA"
+  }
+]

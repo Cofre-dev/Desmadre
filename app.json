@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "El Desmadre Total",
+    "slug": "el-desmadre-total",
+    "version": "1.0.0",
+    "scheme": "eldesmadretotal",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#121212"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.desmadre.total"
+    },
+    "android": {
+      "package": "com.desmadre.total",
+      "adaptiveIcon": {
+        "backgroundColor": "#121212"
+      }
+    }
+  }
+}
